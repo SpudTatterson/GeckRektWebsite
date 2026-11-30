@@ -12,6 +12,18 @@ production build, without a link in the public navigation.
 
 ## Development
 
+## Steam QR link
+
+The printed QR destination `https://geckrekt.com/steamqr1` redirects to
+`/join/?source=qr&utm_source=steamqr1` for now, preserving the join page's QR scan tracking.
+Once the Steam page is public, set `steamPageLive` to `true` in
+`public/steamqr1/index.html` and deploy. The same printed QR will then open
+`https://store.steampowered.com/app/5385750/Geck_REKT/?utm_source=steamqr1`.
+Also update the no-JavaScript refresh URL and fallback link to the Steam URL.
+This switch is manual; the static site does not check Steam availability.
+
+## Development
+
 ```sh
 npm install
 npm run serve
