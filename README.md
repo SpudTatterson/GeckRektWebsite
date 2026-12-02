@@ -52,3 +52,23 @@ remain in Drive. The featured clips include Playing Dangerous Catch.
 
 The quick-access panel above game facts links to all downloads and page sections.
 The tongue tug-of-war preview starts at 00:11 of the original TongueStruggle.mp4.
+
+The vertical camera section at `/press/#vertical-camera` features three 540x960,
+30fps VP9 WebM previews with WebP posters. Source footage comes from
+`VerticalNov` (ForestFight, RocketKill_ToungeFight, and JukeIntoMeteor).
+These compact local downloads are previews, not full-resolution originals.
+
+Recommended additional vertical kit clips: PunchTongueVote (rule voting),
+WeaponRainBarrelExplosion (modifier chaos), and SpikeKill_Dodges (movement and hazards).
+Feature ForestFight, RocketKill_ToungeFight, and JukeIntoMeteor on the page.
+Keep long uncut sessions as optional B-roll rather than featured previews.
+
+Vertical kit selection (original MP4s for Drive; only three WebM previews on the page):
+ForestFight, RocketKill_ToungeFight, JukeIntoMeteor, PunchTongueVote,
+WeaponRainBarrelExplosion, SpikeKill_Dodges, RocketBarrelBlock,
+ThrowBlock_RocketBlock, BarrleKill_BlockedByBarrel, Disrespectful Punch Kill,
+Forgot to Throw, and Tongues_Dogdes.
+
+Vertical MP4 Drive folder: https://drive.google.com/drive/folders/1VNLeeDV2tqO0VGLY98e43vLcKU-xU8b3
+The page links the folder in shortcuts, kit contents, and the vertical section;
+featured WebM players link to their corresponding MP4 files on Drive.
