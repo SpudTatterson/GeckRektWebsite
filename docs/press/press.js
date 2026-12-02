@@ -33,6 +33,7 @@ document.addEventListener('click', (event) => {
   const url = new URL(href, location.href);
   let name = 'press_link_click';
   if (href.startsWith('#')) name = 'press_section_click';
+  else if (link.hasAttribute('download')) name = 'press_download_click';
   else if (url.hostname === 'drive.google.com') name = 'press_asset_click';
   else if (url.pathname.startsWith('/press/assets/')) name = 'press_preview_click';
   else if (url.protocol === 'mailto:') name = 'press_contact_click';

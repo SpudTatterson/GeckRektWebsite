@@ -18,3 +18,6 @@
 .long-description{margin-top:12px}.long-description h3{margin-bottom:18px}.long-description p{max-width:740px}
 
 .download-overview{display:grid;grid-template-columns:1.1fr 1fr;gap:32px;align-items:start}.download-overview .download-shortcuts{align-content:start}.kit-contents{border-left:1px solid #ffffff25;padding-left:28px}.kit-contents h3{font-size:20px;margin-bottom:12px}.kit-contents ul{padding-left:18px;margin:0;font-size:15px;color:var(--muted)}.kit-contents li+li{margin-top:8px}.kit-contents strong{color:var(--text)}@media(max-width:800px){.download-overview{grid-template-columns:1fr;gap:24px}.kit-contents{border-left:0;border-top:1px solid #ffffff25;padding-left:0;padding-top:20px}}
+
+/* Portrait capture previews retain their native framing. */
+.vertical-intro{max-width:880px}.vertical-features{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-block:28px 36px}.vertical-features h3{font-size:22px}.vertical-features p{color:var(--muted);margin-bottom:0}.vertical-clips{grid-template-columns:repeat(3,minmax(0,1fr))}.vertical-clips video{aspect-ratio:9/16;object-fit:contain}.vertical-clips figcaption a{display:inline-block;margin-top:12px;color:var(--orange);font-size:14px}@media(max-width:700px){.vertical-features{grid-template-columns:1fr;gap:20px}.vertical-clips{grid-template-columns:1fr;max-width:380px;margin-inline:auto}}
