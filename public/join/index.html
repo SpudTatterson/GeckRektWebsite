@@ -14,6 +14,15 @@
     <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Roboto:wght@400;500;700;800&display=swap"
         rel="stylesheet">
     <title>Join GECK REKT</title>
+    <script>
+        // Enable and redeploy to send join-page visitors straight to Steam.
+        var joinRedirectToSteam = false
+        var joinSteamUrl = new URL('https://store.steampowered.com/app/5385750/Geck_REKT/?utm_source=join')
+        new URLSearchParams(location.search).forEach(function (value, key) {
+            if (key.indexOf('utm_') === 0) joinSteamUrl.searchParams.set(key, value)
+        })
+        if (joinRedirectToSteam) window.location.replace(joinSteamUrl.href)
+    </script>
     <style>
         :root {
             --i: #f6f0d5;
@@ -360,7 +369,11 @@
                 <!-- <p class="note">Double opt-in. Unsubscribe or update your preferences any time.</p> -->
             </form>
         </section>
-        <nav class="links" aria-label="GECK REKT social links"><a class="social" href="/i"><img
+        <nav class="links" aria-label="GECK REKT social links">
+            <a id="join-steam" class="social" href="https://store.steampowered.com/app/5385750/Geck_REKT/?utm_source=join" target="_blank" rel="noopener noreferrer">
+                <img src="/social/steam.svg" alt=""><span><strong>Steam</strong><span>Wishlist GECK REKT on Steam</span></span>
+            </a>
+            <a class="social" href="/i"><img
                     src="/social/instagram.svg" alt=""><span><strong>Instagram</strong><span>Follow the world of GECK
                         REKT</span></span></a><a class="social" href="https://discord.gg/P74dmxKdWR" target="_blank"
                 rel="noopener noreferrer"><img src="/social/discord.svg" alt=""><span><strong>Discord</strong><span>Join
@@ -375,6 +388,7 @@
             class="back" href="/"> Back to the main site</a>
         <footer>&copy; 2026 GECK REKT</footer>
     </main>
+    <script>document.getElementById('join-steam').href = joinSteamUrl.href</script>
     <script>if (new URLSearchParams(location.search).get("source") === "qr") { geckrektAnalytics.event("event", "qr_scan", { location: "join" }); }</script>
 </body>
 
