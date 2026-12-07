@@ -12,8 +12,13 @@ production build, without a link in the public navigation.
 
 ## Development
 
+All redirect pages and the join page's Steam link include `utm_medium=website`.
+Steam links retain their route-specific `utm_source`; social redirects use
+`utm_source=geckrekt`. These tags are also present in no-JavaScript fallback links.
+
 The join page includes a Steam wishlist link with `utm_source=join` by default,
-preserving incoming `utm_*` parameters. To redirect all `/join/` visitors straight
+preserving incoming `utm_*` parameters while setting `utm_medium=website`.
+To redirect all `/join/` visitors straight
 to Steam, enable `joinRedirectToSteam` in `public/join/index.html` and redeploy.
 This switch is off by default so the join page remains visible.
 

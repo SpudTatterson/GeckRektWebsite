@@ -1,4 +1,4 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="en">
 
 <head>
@@ -17,10 +17,11 @@
     <script>
         // Enable and redeploy to send join-page visitors straight to Steam.
         var joinRedirectToSteam = false
-        var joinSteamUrl = new URL('https://store.steampowered.com/app/5385750/Geck_REKT/?utm_source=join')
+        var joinSteamUrl = new URL('https://store.steampowered.com/app/5385750/Geck_REKT/?utm_source=join&utm_medium=website')
         new URLSearchParams(location.search).forEach(function (value, key) {
             if (key.indexOf('utm_') === 0) joinSteamUrl.searchParams.set(key, value)
         })
+        joinSteamUrl.searchParams.set('utm_medium', 'website')
         if (joinRedirectToSteam) window.location.replace(joinSteamUrl.href)
     </script>
     <style>
@@ -411,7 +412,7 @@
             </form>
         </section>
         <nav class="links" aria-label="GECK REKT social links">
-            <a id="join-steam" class="social" href="https://store.steampowered.com/app/5385750/Geck_REKT/?utm_source=join" target="_blank" rel="noopener noreferrer">
+            <a id="join-steam" class="social" href="https://store.steampowered.com/app/5385750/Geck_REKT/?utm_source=join&utm_medium=website" target="_blank" rel="noopener noreferrer">
                 <img src="/social/steam.svg" alt=""><span><strong>Wishlist on Steam</strong><span>GECK REKT is coming. Be ready.</span></span>
             </a>
             <a class="social" href="/i"><img
