@@ -113,6 +113,47 @@
             font-size: .78rem
         }
 
+        #join-steam {
+            min-height: 108px;
+            gap: 20px;
+            margin-bottom: 10px;
+            padding: 22px;
+            border: 2px solid var(--y);
+            background: var(--y);
+            color: var(--b);
+            box-shadow: 6px 6px 0 var(--r)
+        }
+
+        #join-steam img {
+            width: 44px;
+            height: 44px;
+            flex-shrink: 0;
+            filter: brightness(0)
+        }
+
+        #join-steam strong {
+            color: var(--b);
+            font-family: 'Lilita One', sans-serif;
+            font-size: clamp(1.65rem, 7vw, 2.25rem);
+            font-weight: 400;
+            line-height: 1.1;
+            text-transform: uppercase
+        }
+
+        #join-steam span {
+            color: var(--b);
+            font-size: 1rem
+        }
+
+        #join-steam:hover {
+            background: #ffe76a
+        }
+
+        #join-steam:focus-visible {
+            outline: 3px solid var(--i);
+            outline-offset: 5px
+        }
+
         .signup {
             margin-top: 52px;
             margin-bottom: 10px;
@@ -371,7 +412,7 @@
         </section>
         <nav class="links" aria-label="GECK REKT social links">
             <a id="join-steam" class="social" href="https://store.steampowered.com/app/5385750/Geck_REKT/?utm_source=join" target="_blank" rel="noopener noreferrer">
-                <img src="/social/steam.svg" alt=""><span><strong>Steam</strong><span>Wishlist GECK REKT on Steam</span></span>
+                <img src="/social/steam.svg" alt=""><span><strong>Wishlist on Steam</strong><span>GECK REKT is coming. Be ready.</span></span>
             </a>
             <a class="social" href="/i"><img
                     src="/social/instagram.svg" alt=""><span><strong>Instagram</strong><span>Follow the world of GECK
