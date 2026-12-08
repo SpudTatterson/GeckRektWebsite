@@ -10,7 +10,7 @@
         <a href="#media">Media</a>
         <a href="#community">Community</a>
         <a href="/press/">Press kit</a>
-        <a class="nav-cta" href="#updates">Get updates</a>
+        <a class="nav-cta" href="https://store.steampowered.com/app/5385750/Geck_REKT/?utm_source=homepage&amp;utm_medium=website" target="_blank" rel="noopener noreferrer" @click="trackSocial('steam', 'header')"><img class="steam-icon" src="/social/steam.svg" alt="">Wishlist on Steam</a>
       </nav>
     </header>
 
@@ -31,7 +31,7 @@
             <span>Consoles planned later</span>
           </div>
           <div class="hero-actions">
-            <a class="button" href="#updates">Get updates <span aria-hidden="true">↗</span></a>
+            <a class="button wishlist-button" href="https://store.steampowered.com/app/5385750/Geck_REKT/?utm_source=homepage&amp;utm_medium=website" target="_blank" rel="noopener noreferrer" @click="trackSocial('steam', 'hero')">Wishlist on Steam <img class="steam-icon" src="/social/steam.svg" alt=""></a>
             <a class="text-link" href="#media">Watch gameplay ↓</a>
           </div>
         </div>
@@ -55,7 +55,7 @@
       </section>
 
       <div class="status-strip" aria-label="Game status">
-        <span>In development</span><i>✦</i><span>Gameplay revealed</span><i>✦</i><span>In development</span>
+        <span>In development</span><i>✦</i><span>Steam page live</span><i>✦</i><span>Wishlist now</span>
       </div>
 
       <section class="about section" id="about">
@@ -225,6 +225,9 @@
         </div>
         <p class="community-intro">Find your next rivals on Discord, catch the latest gameplay, and follow what’s coming to Geck REKT.</p>
         <nav class="community-links" aria-label="Follow Geck REKT">
+          <a class="community-link" href="https://store.steampowered.com/app/5385750/Geck_REKT/?utm_source=homepage&amp;utm_medium=website" target="_blank" rel="noopener noreferrer" @click="trackSocial('steam', 'community')">
+            <img src="/social/steam.svg" alt=""><span><strong>Steam</strong><small>Wishlist Geck REKT</small></span><span class="community-arrow" aria-hidden="true">↗</span>
+          </a>
           <a class="community-link community-discord" href="https://discord.gg/P74dmxKdWR" target="_blank" rel="noopener noreferrer" @click="trackSocial('discord', 'community')">
             <img src="/social/discord.svg" alt=""><span><strong>Discord</strong><small>Meet the community</small></span><span class="community-arrow" aria-hidden="true">↗</span>
           </a>
@@ -265,7 +268,7 @@
             <legend>Tell me about:</legend>
             <label class="interest"><input v-model="selectedInterests" type="checkbox" name="lists_28[]" value="5"><span>Playtests</span></label>
             <label class="interest"><input v-model="selectedInterests" type="checkbox" name="lists_28[]" value="6"><span>Tournaments &amp; events</span></label>
-            <label class="interest"><input v-model="selectedInterests" type="checkbox" name="lists_28[]" value="7"><span>Steam page &amp; release</span></label>
+            <label class="interest"><input v-model="selectedInterests" type="checkbox" name="lists_28[]" value="7"><span>Release announcements</span></label>
             <label class="interest"><input v-model="selectedInterests" type="checkbox" name="lists_28[]" value="8"><span>Development updates</span></label>
           </fieldset>
           <input class="honeypot" type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -386,7 +389,8 @@ body { margin: 0; background: @bodyBgColor; }
 
 nav { display: flex; align-items: center; gap: 38px; }
 nav a { text-decoration: none; text-transform: uppercase; letter-spacing: .08em; font-size: .7rem; font-weight: 750; }
-.nav-cta { border: 1px solid @textColor; padding: 9px 14px; }
+.nav-cta { display: inline-flex; align-items: center; gap: 10px; border: 1px solid @textColor; padding: 12px 18px; }
+.steam-icon { width: 24px; height: 24px; flex-shrink: 0; }
 
 .hero {
   width: 92vw;
@@ -417,6 +421,8 @@ nav a { text-decoration: none; text-transform: uppercase; letter-spacing: .08em;
 .platform-line strong { color: @accentColor; }
 .hero-actions { display: flex; gap: 28px; align-items: center; margin-top: 32px; }
 .button { min-width: 215px; padding: 15px 18px; display: inline-flex; justify-content: space-between; background: @accentColor; color: @contentBgColor !important; box-shadow: 6px 6px 0 @highlightColor; text-decoration: none; text-transform: uppercase; letter-spacing: .06em; font-size: .7rem; font-weight: 750; }
+.wishlist-button { min-width: ~"min(300px, 100%)"; min-height: 68px; padding: 20px 24px; align-items: center; gap: 24px; font-size: .95rem; }
+.wishlist-button .steam-icon { width: 32px; height: 32px; filter: brightness(0); }
 .text-link { font-size: .7rem; font-weight: 750; text-transform: uppercase; text-underline-offset: 6px; }
 
 .hero-art { width: 46vw; max-width: 620px; aspect-ratio: 16 / 10; position: relative; justify-self: end; transform: rotate(3.5deg); box-shadow: 14px 16px 0 @bodyBgColor; }
