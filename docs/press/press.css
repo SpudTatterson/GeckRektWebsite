@@ -21,3 +21,5 @@
 
 /* Portrait capture previews retain their native framing. */
 .vertical-intro{max-width:880px}.vertical-features{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-block:28px 36px}.vertical-features h3{font-size:22px}.vertical-features p{color:var(--muted);margin-bottom:0}.vertical-clips{grid-template-columns:repeat(3,minmax(0,1fr))}.vertical-clips video{aspect-ratio:9/16;object-fit:contain}.vertical-clips figcaption a{display:inline-block;margin-top:12px;color:var(--orange);font-size:14px}@media(max-width:700px){.vertical-features{grid-template-columns:1fr;gap:20px}.vertical-clips{grid-template-columns:1fr;max-width:380px;margin-inline:auto}}
+
+.hero-actions{display:flex;align-items:center;flex-wrap:wrap;gap:20px}.hero-actions>a:not(.button){font-weight:750}
